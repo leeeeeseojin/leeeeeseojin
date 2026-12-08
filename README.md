@@ -4,9 +4,9 @@
 
 Undergraduate (entered 2024) · Computer and Information Engineering, Intelligent Information · Kwangwoon University
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=2000&pause=3000&color=7C3AED&center=true&vCenter=true&width=520&height=50&lines=AI+Agent+UX;Interactive+Systems" alt="AI Agent UX, Interactive Systems">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=2000&pause=3000&color=7C3AED&center=true&vCenter=true&width=520&height=50&lines=Human-Centered+AI;AI+Agent+Evaluation" alt="Human-Centered AI, AI Agent Evaluation">
 
-Making capable AI agents easy to understand, guide, and work with.
+Studying how AI agents fail people, and how people can catch it.
 
 ## What I explore
 
